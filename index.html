@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="https://play-lh.googleusercontent.com/ZinEbOOxJl1lxnlsycF34uQQjL-bP0F4nfUicYhrYauOkk8roUAPEsBkArDSrEzHtg=w240-h480-rw">
-    <link href="https://db.onlinewebfonts.com/a/zR4340ZF" rel="stylesheet" type="text/css"/>
-    <link href="https://fonts.googleapis.com/css2?family=Tulpen+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=BioRhyme+Expanded:wght@200&display=swap" rel="stylesheet">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-E675FYQ3DK"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -14,111 +13,85 @@
     
       gtag('config', 'G-E675FYQ3DK');
     </script>
+    <script>
+    (function () {
+      const ua = navigator.userAgent || "";
+      const isAndroid = /Android/i.test(ua);
+      const isAndroidWebView =
+        isAndroid && (/\bwv\b|WebView/i.test(ua) || !/Chrome\/[.0-9]* Mobile/i.test(ua));
+      const hasCustomBridge = typeof window.MyAppBridge !== "undefined";
+      if (isAndroidWebView || hasCustomBridge) {
+        document.documentElement.classList.add("is-webview");
+      }
+    })();
+    </script>
     <title>School</title>
     <style>
         :root {
-            --b: #B60;
-            --t: #FAF9F6;
+            --t: #B60;
+        }
+
+        html.is-webview {
+          filter: invert(1);
         }
 
         body {
-            font-family: "Reso", "Tulpen One", sans-serif;
+            font-family: "BioRhyme Expanded", sans-serif;
             text-align: center;
             margin: 80px 0 40px;
-            background-color: var(--b);
-            color: var(--t);
+            background-color: #000;
+            color: #B60;
             overflow-x: hidden;
             white-space: nowrap;
             transition: background-color 0.5s ease, color 0.5s ease;
         }
 
-        p {
-            font-size: 150px;
-            margin: 0;
-        }
-
         a {
-            font-size: 100px;
-            color: var(--t);
+            font-size: 30px;
+            color: #B60;
             text-decoration: none;
-        }
-
-        hr {
-            width: 99%;
-            border-color: var(--t);
-            background-color: var(--t);
-            border-width: 1px;
-            border-style: solid;
         }
         
         @media only screen and (max-width: 500px) {
             body {
-                margin: 90px 0 40px
+                margin: 40px 0 40px
             }
-            p {
-                font-size: 85px;
-            }
-            a {
-                font-size: 70px;
-            }
-        }
-
-        body.dark-mode {
-            --b: #000;
-            --t: #B60;
         }
     </style>
 </head>
 <body>
-    <p>School</p>
-    <br><br>
-    <hr noshade>
     <br><br>
     <a href="Lab/index.html">
-        [&#x200A;<u>Lab</u>&#x200A;]
+        Lab
     </a>
     <br>
     <br>
     <a href="https://wdsd.net/ho-yu/ssl.php">
-        [&#x200A;<u>Web</u>&#x200A;]
-    </a>
-    <br>
-    <br>
-    <a href="https://classroom.google.com/u/0/h?hl=ja">
-        [&#x200A;<u>Class</u>&#x200A;]
+        Web
     </a>
     <br>
     <br>
     <a href="https://as.ho-yu.ed.jp/">
-        [&#x200A;@<u>Sch</u>&#x200A;]
+        @Sch
+    </a>
+    <br>
+    <br>
+    <a href="https://classroom.google.com/u/0/h?hl=ja">
+        Class
     </a>
     <br>
     <br>
     <a href="https://portal.kawai-juku.ac.jp/">
-        [&#x200A;<u>Kawai</u>&#x200A;]
+        Kawai
     </a>
     <br>
     <br>
     <a href="https://www2.sundai.ac.jp/yobi/sv/sundai/Page/n/1337143816793.html">
-        [&#x200A;<u>Sundai</u>&#x200A;]
+        Sundai
     </a>
     <br>
     <br>
     <br>
     <a href="ut.html" style="font-size: 2px;">　</a>
-
-    <script>
-        function applyDarkMode() {
-            const now = new Date();
-            const hour = now.getHours();
-            if (hour >= 19 || (hour >= 0 && hour < 5)) {
-                document.body.classList.add('dark-mode');
-            } else {
-                document.body.classList.remove('dark-mode');
-            }
-        }
-        applyDarkMode();
-        setInterval(applyDarkMode, 60 * 60 * 1000);
-    </script>
 </body>
 </html>
