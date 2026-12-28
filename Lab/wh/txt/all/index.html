@@ -7,36 +7,26 @@
     <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300&display=swap" rel="stylesheet">
     <title>全征服</title>
     <style>
-        :root {
-            --b: #B60;
-            --t: #FAF9F6;
-        }
-
         body {  
             font-family: "Zen Kaku Gothic New";  
             text-align: center;  
             margin-top: 70px;
             margin-bottom: 100px;
-            background-color: var(--b);
+            background-color: #000;
             overflow-x: hidden;
             white-space: nowrap;
-            transition: background-color 0.5s ease, color 0.5s ease;
         }
 
         a {
             font-size: 70px;
-            color: var(--t);
+            color: #B60;
             text-decoration: none;
         }
         
-        @media only screen and (max-width:500px) 
-        {
-        a {font-size: 45px;}	
-        }
-
-        body.dark-mode {
-            --b: #000;
-            --t: #B60;
+        @media only screen and (max-width:500px) {
+            a {
+                font-size: 30px;
+            }	
         }
 </style>
 </head>
@@ -46,19 +36,5 @@
     <br>
     <br>
     <a href="all-2.html">後半</a>
-
-    <script>
-        function applyDarkMode() {
-            const now = new Date();
-            const hour = now.getHours();
-            if (hour >= 19 || (hour >= 0 && hour < 5)) {
-                document.body.classList.add('dark-mode');
-            } else {
-                document.body.classList.remove('dark-mode');
-            }
-        }
-        applyDarkMode();
-        setInterval(applyDarkMode, 60 * 60 * 1000);
-    </script>
 </body>
 </html>
